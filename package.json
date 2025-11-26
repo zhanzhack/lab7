@@ -9,14 +9,21 @@
     "web": "expo start --web"
   },
   "dependencies": {
+    "cors": "^2.8.5",
     "expo": "~54.0.25",
     "expo-status-bar": "~3.0.8",
+    "express": "^5.1.0",
     "react": "19.1.0",
-    "react-native": "0.81.5"
+    "react-native": "0.81.5",
+    "ws": "^8.18.3"
   },
   "devDependencies": {
     "@types/react": "~19.1.0",
     "typescript": "~5.9.2"
   },
-  "private": true
+  "private": true,
+  "description": "",
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
 }
